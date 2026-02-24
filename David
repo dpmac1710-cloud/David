@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Le'Veon Bell: The Most Patient Running Back Ever</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #003366;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+    }
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .stat-box {
+      background: #eef;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+    .footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Le'Veon Bell:</h1>
+  <p>The Most Patient Running Back Ever</p>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2>🏃‍♂️ What Makes Le'Veon Bell Different?</h2>
+    <p>
+      Le'Veon Bell is known across the NFL for his unmatched patience as a runner. While many backs attack holes aggressively,
+      Bell waits — reading defenses like a chess master and hitting his lanes when they open. This patience turned small gaps
+      into huge gains and made him one of the most effective backs of his era.
+    </p>
+  </section>
+
+  <section class="stat-box">
+    <h3>📊 Signature Traits</h3>
+    <ul>
+      <li>Diagnoses blitzes and delayed defenders</li>
+      <li>Uses timing over speed to break long runs</li>
+      <li>Keeps balance through traffic</li>
+      <li>Respects blocking schemes and waits for clear paths</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🏆 Highlights & Impact</h2>
+    <p>
+      Bell’s style changed how teams evaluate patience in running backs. Coaches praised his football IQ and vision —
+      sometimes more than his physical speed. Instead of fighting through defenders immediately, Bell would float and explode
+      through the right gap at the right time.
+    </p>
+  </section>
+
+  <section class="stat-box">
+    <h3>🧠 What Analysts Say</h3>
+    <p>
+      “Bell’s patience turns chaos into order. He doesn’t run fast — he runs smart.” — Football Analyst Magazine
+    </p>
+  </section>
+
+</div>
+
+<div class="footer">
+  Made by Cameron Twine | Built with ❤️
+</div>
+
+</body>
+</html>
